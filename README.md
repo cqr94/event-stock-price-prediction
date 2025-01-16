@@ -6,14 +6,23 @@ Welcome to the Event-Stock-Price Prediction repository! This project leverages e
 
 Table of Contents
 	1.	Prerequisites
+ 
 	2.	Installation
+ 
 	3.	Workflow
+ 
 	•	1. Data Collection
+ 
 	•	2. Data Preprocessing
+ 
 	•	3. Statistical Analysis
+ 
 	•	4. Model Building
+ 
 	•	5. Model Evaluation
+ 
 	•	6. Model Interpretation
+ 
 	4.	Usage
 	5.	Contributing
 	6.	License
