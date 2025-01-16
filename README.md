@@ -1,5 +1,7 @@
 Event-Stock-Price Prediction
 
+Follow along : https://open.spotify.com/episode/1Xy2vyKQsiyEf5bceQSI9l?si=DbcBUmY1Qcq-jPy0NfUArA
+
 Welcome to the Event-Stock-Price Prediction repository! This project leverages event data and machine learning techniques to predict stock price movements. Follow this guide to set up the environment, execute the workflow, and interpret the results.
 
 Table of Contents
